@@ -1,0 +1,5 @@
+FAILED_LOGIN user=admin ip=192.168.1.50
+FAILED_LOGIN user=admin ip=192.168.1.50
+FAILED_LOGIN user=admin ip=192.168.1.50
+SUCCESS_LOGIN user=marah ip=10.0.0.12
+FAILED_LOGIN user=root ip=203.0.113.9
